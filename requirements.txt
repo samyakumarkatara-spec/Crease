@@ -1,0 +1,6 @@
+duckdb>=1.2
+fastapi>=0.115
+uvicorn[standard]>=0.32
+orjson>=3.10
+sqlglot>=26
+anthropic>=0.50
